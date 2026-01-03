@@ -1,0 +1,32 @@
+[33m4487830[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{0}: pull origin main: Fast-forward
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{1}: reset: moving to HEAD
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{2}: checkout: moving from sunny to main
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{3}: checkout: moving from main to sunny
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{4}: checkout: moving from sunny to main
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{5}: checkout: moving from main to sunny
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{6}: checkout: moving from sunny to main
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{7}: checkout: moving from sunny to sunny
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{8}: checkout: moving from main to sunny
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{9}: checkout: moving from main to main
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{10}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{11}: checkout: moving from main to master
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{12}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{13}: checkout: moving from main to master
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{14}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{15}: checkout: moving from main to master
+[33m3f988fe[m[33m ([m[1;31morigin/sunny[m[33m, [m[1;32msunny[m[33m)[m HEAD@{16}: commit: Signup and login page ui done.
+[33m6fbb9aa[m HEAD@{17}: checkout: moving from main to main
+[33m6fbb9aa[m HEAD@{18}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{19}: checkout: moving from main to master
+[33m6fbb9aa[m HEAD@{20}: commit: main and master merge
+[33me4bb519[m HEAD@{21}: checkout: moving from main to main
+[33me4bb519[m HEAD@{22}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{23}: checkout: moving from main to master
+[33me4bb519[m HEAD@{24}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{25}: checkout: moving from main to master
+[33me4bb519[m HEAD@{26}: checkout: moving from master to main
+[33m0ea6e79[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{27}: reset: moving to origin/master
+[33me4bb519[m HEAD@{28}: checkout: moving from main to master
+[33me4bb519[m HEAD@{29}: checkout: moving from master to main
+[33me4bb519[m HEAD@{30}: checkout: moving from main to master
+[33me4bb519[m HEAD@{31}: commit (initial): Initial commit: Set up Leave Management System with frontend structure
